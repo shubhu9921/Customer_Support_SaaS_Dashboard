@@ -1,0 +1,11 @@
+# Auto-convert text files to LF in Git, CRLF on Windows
+* text=auto
+
+# Explicitly set for common file types
+*.java text
+*.js text
+*.jsx text
+*.css text
+*.html text
+*.json text
+*.md text
